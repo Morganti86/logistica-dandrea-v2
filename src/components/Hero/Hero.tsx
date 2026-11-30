@@ -5,8 +5,10 @@ import { ANOS_EXPERIENCIA } from "@/lib/Constantes";
 
 export default function Hero() {
   return (
-    <section id="inicio" className="min-h-screen flex flex-col pt-[68px] relative overflow-hidden bg-[#111010]">
-
+    <section
+      id="inicio"
+      className="min-h-0 md:min-h-screen flex flex-col pt-[68px] relative overflow-hidden bg-[#111010]"
+    >
       {/* Imagen de fondo */}
       <Image
         src="/Company/Home.webp"
@@ -22,14 +24,13 @@ export default function Hero() {
       />
 
       {/* Contenido principal */}
-      <div className="relative z-10 flex-1 grid grid-cols-1 md:grid-cols-2 gap-0 items-center px-8 md:px-14 py-5">
-
+      <div className="relative z-10 flex-none md:flex-1 grid grid-cols-1 md:grid-cols-2 gap-0 items-center px-8 md:px-14 py-5">
         {/* Izquierda */}
         <div>
           <div className="flex items-center gap-3 mb-8">
             <span className="w-8 h-px bg-[#C8202E]" />
             <span className="text-[#C8202E] text-xs tracking-[0.2em] uppercase">
-              Logística AMBA · Buenos Aires
+              Logística · AMBA
             </span>
           </div>
 
@@ -39,7 +40,7 @@ export default function Hero() {
             <span className="italic text-[#C8202E]">expertas.</span>
           </h1>
 
-          <p className="text-[#666] text-base md:text-lg leading-relaxed font-light max-w-md mb-12">
+          <p className="text-[#666] text-[13px] md:text-lg leading-relaxed font-light max-w-md mb-12">
             Almacenamiento, distribución y seguridad de carga.<br />
             {ANOS_EXPERIENCIA} años construyendo operaciones que no fallan,<br />
             para empresas que no se lo pueden permitir.
